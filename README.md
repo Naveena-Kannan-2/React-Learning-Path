@@ -11,8 +11,8 @@ A personal log of my React learning process — including introduction, installa
      <li> Launched in 2013</li>
 </ul>
 
-> **Why React?**
->
-> - Component-based architecture
-> - Fast rendering with Virtual DOM
-> - Strong ecosystem and community
+## Why React?
+
+- Component-based architecture
+- Fast rendering with Virtual DOM
+- Strong ecosystem and community
