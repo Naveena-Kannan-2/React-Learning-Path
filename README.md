@@ -33,7 +33,9 @@ Much faster and smaller bundle sizes
 
 Steps to be followed:
 
-    1. Run the command in Terminal/Command Prompt > npm create vite @4.1.0
+    1. Run the command in Terminal/Command Prompt
+
+        > npm create vite @4.1.0
 
         Here 4.1.0 is a version number of vite. If you're not aware of the version you can use the below command
 
