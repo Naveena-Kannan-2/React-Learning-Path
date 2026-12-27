@@ -31,7 +31,7 @@ We can download the react app using two ways. - Create React App (CRA)
 This is was provided by official react team - Vite
 Much faster and smaller bundle sizes
 
-Steps to be followed
+Steps to be followed:
 
     1. Run the command in Terminal/Command Prompt
 
@@ -45,3 +45,4 @@ Steps to be followed
     3. It will ask you to enter the package name.
 
         I used like the below
+        ![alt text](image.png)
