@@ -35,13 +35,13 @@ We can download the react app using two ways.
 
 ### Steps to be followed:
 
-1. **Run the command in Terminal/Command Prompt**
+1.  **Run the command in Terminal/Command Prompt**
 
-   ```bash
-       npm create vite @4.1.0
-   ```
+    ```bash
+        npm create vite @4.1.0
+    ```
 
-Here 4.1.0 is a version number of vite. If you're not aware of the version you can use the below command
+    Here 4.1.0 is a version number of vite. If you're not aware of the version you can use the below command
 
     ```bash
         npm create vite @latest
