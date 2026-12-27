@@ -31,7 +31,9 @@ We can download the react app using two ways. - Create React App (CRA)
 This is was provided by official react team - Vite
 Much faster and smaller bundle sizes
 
-Steps to be followed: 1. Run the command in Terminal/Command Prompt > npm create vite @4.1.0
+Steps to be followed:
+
+    1. Run the command in Terminal/Command Prompt > npm create vite @4.1.0
 
         Here 4.1.0 is a version number of vite. If you're not aware of the version you can use the below command
 
@@ -41,4 +43,3 @@ Steps to be followed: 1. Run the command in Terminal/Command Prompt > npm create
     3. It will ask you to enter the package name.
 
         I used like the below
-
