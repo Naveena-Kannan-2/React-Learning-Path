@@ -22,8 +22,7 @@ A personal log of my React learning process — including introduction, installa
 1. Open terminal and run > node -v
    This command is used to findout the latest version that was installed in our machine
 
-2. Use this web to install the latest package of the node modules
-   > nodejs.org
+2. Use this website https://nodejs.org/ to install the latest package of the node modules
 
 ## Creating a react app
 
