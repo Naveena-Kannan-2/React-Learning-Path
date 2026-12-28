@@ -47,8 +47,28 @@ We can download the react app using two ways.
     npm create vite @latest
     ```
 
-2.  It will ask you to enter the project name. You can mention the project name.
-3.  It will ask you to enter the package name.
+2.  It will ask you to enter the Project name, Package name, Framework and Variant. We have to fil those details.
 
-    I used like the below
     ![alt text](image.png)
+
+    Once it is done, it will generate a Host Path.
+
+3.  Open the created folder in the VS.
+
+    ```bash
+        cd <Project Folder>
+    ```
+
+4.  Run the below commands
+
+    ```bash
+        npm install
+    ```
+
+    ```bash
+        npm run dev
+    ```
+
+    ![alt text](image-1.png)
+
+    Once we completed these steps, the initial React App is completed. We can run that host path in browser and see the initial output.
